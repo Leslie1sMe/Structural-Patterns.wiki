@@ -1,0 +1,1 @@
+1.SingleTon Structure [单例模式](https://github.com/Leslie1sMe/Structural-Patterns/blob/master/Php/SingletonPattern.php) 更新：2018-09-25
